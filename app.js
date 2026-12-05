@@ -36,7 +36,7 @@ function pintar() {
   for (const t of ordenadas) {
     const dias = diasRestantes(t.fecha);
     const li = document.createElement('li');
-    li.className = t.hecha ? 'hecha' : dias < 0 ? 'vencida' : dias <= 2 ? 'pronto' : '';
+    li.className = t.hecha ? 'hecha' : dias <= 2 ? 'vencida' : dias <= 5 ? 'pronto' : '';
 
     const check = document.createElement('input');
     check.type = 'checkbox';

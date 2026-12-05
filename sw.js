@@ -1,5 +1,5 @@
 // Cambia la versión cada vez que modifiques algún archivo
-const CACHE = 'pendientes-v1';
+const CACHE = 'pendientes-v2';
 const ARCHIVOS = [
   './', 'index.html', 'styles.css', 'app.js', 'manifest.json',
   'icons/icon-192.png', 'icons/icon-512.png'
