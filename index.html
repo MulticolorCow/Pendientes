@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#4338ca">
+  <meta name="description" content="Organizador de tareas y entregas que funciona sin internet">
+  <title>Pendientes</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Pendientes</h1>
+    <div class="acciones">
+      <button id="btnAvisos" type="button" hidden>Activar avisos</button>
+      <button id="btnInstalar" type="button" hidden>Instalar</button>
+    </div>
+  </header>
+  <p id="sinConexion" role="status" hidden>Sin conexión. Tus tareas se siguen guardando.</p>
+
+  <main>
+    <form id="formulario">
+      <label>Materia <input id="materia" required maxlength="40"></label>
+      <label>Tarea <input id="titulo" required maxlength="100"></label>
+      <label>Fecha de entrega <input id="fecha" type="date" required></label>
+      <button type="submit">Agregar</button>
+    </form>
+
+    <ul id="lista"></ul>
+    <p id="vacio">No tienes pendientes.</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
